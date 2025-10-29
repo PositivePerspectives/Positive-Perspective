@@ -1,0 +1,1 @@
+// BookingForm component merged into App.jsx
